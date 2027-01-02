@@ -1,5 +1,11 @@
 # AugLang 3.0.1
 
+[![AugLang v3.0.1](https://img.shields.io/badge/AugLang-v3.0.1-1967ac.svg)](https://github.com/augmentation-ai/auglang/releases/tag/v3.0.1)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-AugmentationAI%2Fauglang-ffcc4d.svg)](https://huggingface.co/AugmentationAI/auglang)
+[![PLDB](https://img.shields.io/badge/PLDB-Listed-1967ac.svg)](https://pldb.io/concepts/auglang.html)
+[![Freshcode](https://img.shields.io/badge/Freshcode-Listed-1967ac.svg)](https://freshcode.club/projects/auglang)
+[![DevHunt](https://img.shields.io/badge/DevHunt-Listed-1967ac.svg)](https://devhunt.org/tool/augmem-auglang-augur)
+
 > **If you like zero-bloat native toolchains, please star this repo!** A single star helps independent systems tooling reach more engineers.
 >
 > **Explore the full open-source stack:** [Augur](https://github.com/augmentation-ai/Augur) (`205 KB` CPU AI runtime) | [AugMem](https://github.com/augmentation-ai/augmem) (zero-LLM persistent memory & MCP) | [VPQN](https://github.com/augmentation-ai/VPQN) (post-quantum device mesh) | [AugNet](https://github.com/augmentation-ai/augnet) (overlay preview) | [Release Dossier](https://augmentationai.com/news/auglang-v3-0-0-and-sovereign-stack/)
